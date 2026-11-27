@@ -177,16 +177,15 @@ drwxr-x---  3 quickbite quickbite 4096 Nov 26 14:32 quickbite
 
 ## 6. Cấu Trúc Thư Mục Nộp Bài
 
+Cấu trúc dự án được chuẩn hóa tối giản ngay tại thư mục gốc của repository:
+
 ```text
 .
 ├── README.md                                    # Tài liệu học tập & báo cáo kết quả
 ├── setup-dirs.sh                                # Script tự động hóa triển khai
 ├── permissions.png                              # Ảnh minh chứng kết quả lệnh ls -la /opt
-└── homework/
-    └── session_01/
-        └── exercise_04/
-            ├── setup-dirs.sh                    # File script nộp bài chính thức
-            └── permissions.png                  # Ảnh minh chứng nộp bài chính thức
+├── PROMPT_WORKFLOW.md                           # Master Prompt quy trình chuẩn hóa
+└── THEORY_KNOWLEDGE.md                          # Tài liệu lý thuyết chuyên sâu
 ```
 
 ---
